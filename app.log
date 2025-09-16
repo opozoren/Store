@@ -1,0 +1,163 @@
+{"level":30,"time":1756399810471,"pid":63413,"msg":"Authentication successful!"}
+{"level":30,"time":1756400022625,"pid":64373,"msg":"Authentication successful!"}
+{"level":30,"time":1756400050323,"pid":64634,"msg":"Authentication successful!"}
+{"level":30,"time":1756400053832,"pid":64660,"msg":"Authentication successful!"}
+{"level":30,"time":1756400201832,"pid":65185,"msg":"Authentication successful!"}
+{"level":30,"time":1756400449618,"pid":65528,"msg":"Authentication successful!"}
+{"level":30,"time":1756400454844,"pid":65528,"msg":"Get all brands"}
+{"level":30,"time":1756400842864,"pid":66404,"msg":"Authentication successful!"}
+{"level":30,"time":1756401055088,"pid":66930,"msg":"Authentication successful!"}
+{"level":30,"time":1756401121542,"pid":67279,"msg":"Authentication successful!"}
+{"level":30,"time":1756401515226,"pid":69803,"msg":"Authentication successful!"}
+{"level":30,"time":1756401580318,"pid":69803,"msg":"Begin get all brands"}
+{"level":30,"time":1756401650733,"pid":70572,"msg":"Authentication successful!"}
+{"level":30,"time":1756401809169,"pid":71079,"msg":"Authentication successful!"}
+{"level":30,"time":1756401904671,"pid":71466,"msg":"Authentication successful!"}
+{"level":30,"time":1756401933375,"pid":71750,"msg":"Authentication successful!"}
+{"level":30,"time":1756401946543,"pid":71791,"msg":"Authentication successful!"}
+{"level":30,"time":1756402130309,"pid":72942,"msg":"Authentication successful!"}
+{"level":30,"time":1756402133254,"pid":72942,"msg":"Get all brand requested"}
+{"level":30,"time":1756402133271,"pid":72942,"brands":[{"id":1,"name":"Apple","createdAt":"2025-08-26T04:25:59.686Z","updatedAt":"2025-08-26T04:25:59.686Z"},{"id":2,"name":"chel","createdAt":"2025-08-26T05:50:06.782Z","updatedAt":"2025-08-26T05:50:06.782Z"},{"id":4,"name":"31311","createdAt":"2025-08-26T05:50:11.060Z","updatedAt":"2025-08-26T05:50:11.060Z"},{"id":5,"name":"Andrey","createdAt":"2025-08-27T02:42:31.819Z","updatedAt":"2025-08-27T02:42:31.819Z"},{"id":6,"name":"Sosi","createdAt":"2025-08-27T02:43:20.134Z","updatedAt":"2025-08-27T02:43:20.134Z"},{"id":7,"name":"Sos2i","createdAt":"2025-08-27T02:45:19.551Z","updatedAt":"2025-08-27T02:45:19.551Z"},{"id":8,"name":"1111","createdAt":"2025-08-27T02:45:32.564Z","updatedAt":"2025-08-27T02:45:32.564Z"},{"id":9,"name":"Pizda","createdAt":"2025-08-27T03:54:31.614Z","updatedAt":"2025-08-27T03:54:31.614Z"},{"id":10,"name":"fdfd","createdAt":"2025-08-27T03:54:44.650Z","updatedAt":"2025-08-27T03:54:44.650Z"},{"id":11,"name":"1313131","createdAt":"2025-08-27T03:54:48.061Z","updatedAt":"2025-08-27T03:54:48.061Z"},{"id":12,"name":"mISHA","createdAt":"2025-08-27T04:05:14.244Z","updatedAt":"2025-08-27T04:05:14.244Z"},{"id":13,"name":"fsfsfs","createdAt":"2025-08-27T04:08:20.275Z","updatedAt":"2025-08-27T04:08:20.275Z"},{"id":14,"name":"Hello world","createdAt":"2025-08-27T05:34:43.401Z","updatedAt":"2025-08-27T05:34:43.401Z"},{"id":15,"name":"Misha","createdAt":"2025-08-27T14:03:36.611Z","updatedAt":"2025-08-27T14:03:36.611Z"}],"msg":"Successfully get brands"}
+{"level":30,"time":1756402230423,"pid":73112,"msg":"Authentication successful!"}
+{"level":30,"time":1756402305629,"pid":73257,"msg":"Authentication successful!"}
+{"level":30,"time":1756402318486,"pid":73257,"name":{"name":"31dafsfs"},"msg":"Create brand requested"}
+{"level":40,"time":1756402318487,"pid":73257,"error":"Cannot access 'brand' before initialization","msg":"Brand creation failed"}
+{"level":30,"time":1756402318487,"pid":73257,"error":"Cannot access 'brand' before initialization","msg":"Catch ApiError"}
+{"level":30,"time":1756402372691,"pid":73356,"msg":"Authentication successful!"}
+{"level":30,"time":1756402375068,"pid":73356,"name":{"name":"31dafsfs"},"msg":"Create brand requested"}
+{"level":30,"time":1756402375160,"pid":73356,"brand":{"id":17,"name":"31dafsfs","updatedAt":"2025-08-28T17:32:55.069Z","createdAt":"2025-08-28T17:32:55.069Z"},"msg":"Successfuly create brand"}
+{"level":30,"time":1756402388921,"pid":73356,"msg":"Get all brand requested"}
+{"level":30,"time":1756402388946,"pid":73356,"count":15,"msg":"Successfully get brands"}
+{"level":30,"time":1756402429889,"pid":73498,"msg":"Authentication successful!"}
+{"level":30,"time":1756402432498,"pid":73498,"msg":"Get all brand requested"}
+{"level":30,"time":1756402432514,"pid":73498,"count":15,"msg":"Successfully get brands"}
+{"level":30,"time":1756402443145,"pid":73498,"name":{"name":"31daааыfsfs"},"msg":"Create brand requested"}
+{"level":30,"time":1756402443181,"pid":73498,"brand":{"id":18,"name":"31daааыfsfs","updatedAt":"2025-08-28T17:34:03.147Z","createdAt":"2025-08-28T17:34:03.147Z"},"msg":"Successfuly create brand"}
+{"level":30,"time":1756402477428,"pid":73498,"error":"\"name\" is not allowed to be empty","msg":"Object doesnt match schema"}
+{"level":30,"time":1756402477429,"pid":73498,"error":"\"name\" is not allowed to be empty","msg":"Catch ApiError"}
+{"level":30,"time":1756402525303,"pid":73590,"msg":"Authentication successful!"}
+{"level":30,"time":1756402528078,"pid":73590,"msg":"Object doesnt match schema"}
+{"level":30,"time":1756402528079,"pid":73590,"error":"\"name\" is not allowed to be empty","msg":"Catch ApiError"}
+{"level":30,"time":1756402628625,"pid":73767,"msg":"Authentication successful!"}
+{"level":30,"time":1756402636757,"pid":73767,"name":{"name":"вфвф"},"msg":"Create brand requested"}
+{"level":30,"time":1756402636778,"pid":73767,"brand":{"id":19,"name":"вфвф","updatedAt":"2025-08-28T17:37:16.759Z","createdAt":"2025-08-28T17:37:16.759Z"},"msg":"Successfuly create brand"}
+{"level":30,"time":1756403105937,"pid":75746,"msg":"Authentication successful!"}
+{"level":30,"time":1756403536217,"pid":77344,"msg":"Authentication successful!"}
+{"level":30,"time":1756403541925,"pid":77344,"name":"вфвф","msg":"Create brand requested"}
+{"level":40,"time":1756403541943,"pid":77344,"msg":"Brand creation failed"}
+{"level":40,"time":1756403541944,"pid":77344,"error":"повторяющееся значение ключа нарушает ограничение уникальности \"brands_name_key223\"","msg":"Catch ApiError"}
+{"level":30,"time":1756403552333,"pid":77344,"msg":"Get all brand requested"}
+{"level":30,"time":1756403552360,"pid":77344,"count":17,"msg":"Successfully get brands"}
+{"level":30,"time":1756403592059,"pid":77627,"msg":"Authentication successful!"}
+{"level":30,"time":1756403594363,"pid":77627,"msg":"Get all brand requested"}
+{"level":30,"time":1756403594379,"pid":77627,"count":17,"msg":"Successfully get brands"}
+{"level":30,"time":1756403605586,"pid":77627,"name":"вфвф","message":"Create brand requested"}
+{"level":40,"time":1756403605616,"pid":77627,"msg":"Brand creation failed"}
+{"level":40,"time":1756403605617,"pid":77627,"error":"повторяющееся значение ключа нарушает ограничение уникальности \"brands_name_key223\"","msg":"Catch ApiError"}
+{"level":30,"time":1756403655851,"pid":77712,"msg":"Authentication successful!"}
+{"level":30,"time":1756403707260,"pid":77876,"msg":"Authentication successful!"}
+{"level":30,"time":1756538353900,"pid":29242,"msg":"Authentication successful!"}
+{"level":30,"time":1756538379245,"pid":29242,"msg":"Get all brand requested"}
+{"level":30,"time":1756538379313,"pid":29242,"count":17,"msg":"Successfully get brands"}
+{"level":30,"time":1756538388097,"pid":29563,"msg":"Authentication successful!"}
+{"level":30,"time":1756538392194,"pid":29563,"msg":"Get all brand requested"}
+{"level":30,"time":1756538392202,"pid":29563,"count":17,"msg":"Successfully get brands"}
+{"level":30,"time":1756538434306,"pid":29563,"devices":[{"id":17,"name":"Iphone","price":123,"rating":null,"img":"1fdb8eb5-b53f-4a64-bdce-01da56875721.jpg","createdAt":"2025-08-26T06:35:20.614Z","updatedAt":"2025-08-26T06:35:20.614Z","typeId":1,"brandId":1},{"id":18,"name":"Android","price":123,"rating":null,"img":"f94f56ab-2f34-4199-aea9-15af4396d8ae.jpg","createdAt":"2025-08-26T06:35:41.091Z","updatedAt":"2025-08-26T06:35:41.091Z","typeId":1,"brandId":1},{"id":19,"name":"kal","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T08:59:47.410Z","updatedAt":"2025-08-28T08:59:47.410Z","typeId":1,"brandId":5},{"id":20,"name":"k3131al","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:21:26.930Z","updatedAt":"2025-08-28T09:21:26.930Z","typeId":1,"brandId":5},{"id":23,"name":"3131131ds","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:30:05.239Z","updatedAt":"2025-08-28T09:30:05.239Z","typeId":1,"brandId":5},{"id":24,"name":"31ds","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:50:08.594Z","updatedAt":"2025-08-28T09:50:08.594Z","typeId":1,"brandId":5},{"id":26,"name":"31dafsfs","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:52:57.490Z","updatedAt":"2025-08-28T09:52:57.490Z","typeId":1,"brandId":5},{"id":27,"name":"fsfs","price":123131,"rating":null,"img":"49a3db80-20ad-4059-8970-bdca15299820.jpg","createdAt":"2025-08-28T10:58:57.747Z","updatedAt":"2025-08-28T10:58:57.747Z","typeId":2,"brandId":1}],"msg":"Get all devices success"}
+{"level":30,"time":1756538455541,"pid":29728,"msg":"Authentication successful!"}
+{"level":30,"time":1756538458000,"pid":29728,"devices":[{"id":17,"name":"Iphone","price":123,"rating":null,"img":"1fdb8eb5-b53f-4a64-bdce-01da56875721.jpg","createdAt":"2025-08-26T06:35:20.614Z","updatedAt":"2025-08-26T06:35:20.614Z","typeId":1,"brandId":1},{"id":18,"name":"Android","price":123,"rating":null,"img":"f94f56ab-2f34-4199-aea9-15af4396d8ae.jpg","createdAt":"2025-08-26T06:35:41.091Z","updatedAt":"2025-08-26T06:35:41.091Z","typeId":1,"brandId":1},{"id":19,"name":"kal","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T08:59:47.410Z","updatedAt":"2025-08-28T08:59:47.410Z","typeId":1,"brandId":5},{"id":20,"name":"k3131al","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:21:26.930Z","updatedAt":"2025-08-28T09:21:26.930Z","typeId":1,"brandId":5},{"id":23,"name":"3131131ds","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:30:05.239Z","updatedAt":"2025-08-28T09:30:05.239Z","typeId":1,"brandId":5},{"id":24,"name":"31ds","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:50:08.594Z","updatedAt":"2025-08-28T09:50:08.594Z","typeId":1,"brandId":5},{"id":26,"name":"31dafsfs","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:52:57.490Z","updatedAt":"2025-08-28T09:52:57.490Z","typeId":1,"brandId":5},{"id":27,"name":"fsfs","price":123131,"rating":null,"img":"49a3db80-20ad-4059-8970-bdca15299820.jpg","createdAt":"2025-08-28T10:58:57.747Z","updatedAt":"2025-08-28T10:58:57.747Z","typeId":2,"brandId":1}],"msg":"Get all devices success"}
+{"level":30,"time":1756538468454,"pid":29793,"msg":"Authentication successful!"}
+{"level":30,"time":1756538480478,"pid":29923,"msg":"Authentication successful!"}
+{"level":30,"time":1756538497671,"pid":30079,"msg":"Authentication successful!"}
+{"level":30,"time":1756538522445,"pid":30160,"msg":"Authentication successful!"}
+{"level":30,"time":1756538618313,"pid":31641,"msg":"Authentication successful!"}
+{"level":30,"time":1756538641998,"pid":31908,"msg":"Authentication successful!"}
+{"level":30,"time":1756538700225,"pid":32178,"msg":"Authentication successful!"}
+{"level":30,"time":1756538713952,"pid":32276,"msg":"Authentication successful!"}
+{"level":30,"time":1756538716035,"pid":32276,"devices":[{"id":17,"name":"Iphone","price":123,"rating":null,"img":"1fdb8eb5-b53f-4a64-bdce-01da56875721.jpg","createdAt":"2025-08-26T06:35:20.614Z","updatedAt":"2025-08-26T06:35:20.614Z","typeId":1,"brandId":1},{"id":18,"name":"Android","price":123,"rating":null,"img":"f94f56ab-2f34-4199-aea9-15af4396d8ae.jpg","createdAt":"2025-08-26T06:35:41.091Z","updatedAt":"2025-08-26T06:35:41.091Z","typeId":1,"brandId":1},{"id":19,"name":"kal","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T08:59:47.410Z","updatedAt":"2025-08-28T08:59:47.410Z","typeId":1,"brandId":5},{"id":20,"name":"k3131al","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:21:26.930Z","updatedAt":"2025-08-28T09:21:26.930Z","typeId":1,"brandId":5},{"id":23,"name":"3131131ds","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:30:05.239Z","updatedAt":"2025-08-28T09:30:05.239Z","typeId":1,"brandId":5},{"id":24,"name":"31ds","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:50:08.594Z","updatedAt":"2025-08-28T09:50:08.594Z","typeId":1,"brandId":5},{"id":26,"name":"31dafsfs","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:52:57.490Z","updatedAt":"2025-08-28T09:52:57.490Z","typeId":1,"brandId":5},{"id":27,"name":"fsfs","price":123131,"rating":null,"img":"49a3db80-20ad-4059-8970-bdca15299820.jpg","createdAt":"2025-08-28T10:58:57.747Z","updatedAt":"2025-08-28T10:58:57.747Z","typeId":2,"brandId":1}],"msg":"Get all devices success"}
+{"level":30,"time":1756538932426,"pid":32525,"msg":"Authentication successful!"}
+{"level":30,"time":1756538980440,"pid":32657,"msg":"Authentication successful!"}
+{"level":30,"time":1756539001624,"pid":32927,"msg":"Authentication successful!"}
+{"level":30,"time":1756539104846,"pid":33217,"msg":"Authentication successful!"}
+{"level":30,"time":1756539152006,"pid":33357,"msg":"Authentication successful!"}
+{"level":30,"time":1756539158171,"pid":33408,"msg":"Authentication successful!"}
+{"level":30,"time":1756539162144,"pid":33449,"msg":"Authentication successful!"}
+{"level":30,"time":1756539174938,"pid":33516,"msg":"Authentication successful!"}
+{"level":30,"time":1756539254471,"pid":33647,"msg":"Authentication successful!"}
+{"level":30,"time":1756539260998,"pid":33701,"msg":"Authentication successful!"}
+{"level":30,"time":1756539295606,"pid":33857,"msg":"Authentication successful!"}
+{"level":20,"time":1756539298182,"pid":33857,"devices":[{"id":17,"name":"Iphone","price":123,"rating":null,"img":"1fdb8eb5-b53f-4a64-bdce-01da56875721.jpg","createdAt":"2025-08-26T06:35:20.614Z","updatedAt":"2025-08-26T06:35:20.614Z","typeId":1,"brandId":1},{"id":18,"name":"Android","price":123,"rating":null,"img":"f94f56ab-2f34-4199-aea9-15af4396d8ae.jpg","createdAt":"2025-08-26T06:35:41.091Z","updatedAt":"2025-08-26T06:35:41.091Z","typeId":1,"brandId":1},{"id":19,"name":"kal","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T08:59:47.410Z","updatedAt":"2025-08-28T08:59:47.410Z","typeId":1,"brandId":5},{"id":20,"name":"k3131al","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:21:26.930Z","updatedAt":"2025-08-28T09:21:26.930Z","typeId":1,"brandId":5},{"id":23,"name":"3131131ds","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:30:05.239Z","updatedAt":"2025-08-28T09:30:05.239Z","typeId":1,"brandId":5},{"id":24,"name":"31ds","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:50:08.594Z","updatedAt":"2025-08-28T09:50:08.594Z","typeId":1,"brandId":5},{"id":26,"name":"31dafsfs","price":12312,"rating":null,"img":null,"createdAt":"2025-08-28T09:52:57.490Z","updatedAt":"2025-08-28T09:52:57.490Z","typeId":1,"brandId":5},{"id":27,"name":"fsfs","price":123131,"rating":null,"img":"49a3db80-20ad-4059-8970-bdca15299820.jpg","createdAt":"2025-08-28T10:58:57.747Z","updatedAt":"2025-08-28T10:58:57.747Z","typeId":2,"brandId":1}],"msg":"Get all devices success"}
+{"level":30,"time":1756539308420,"pid":33999,"msg":"Authentication successful!"}
+{"level":30,"time":1756552534125,"pid":58499,"msg":"Authentication successful!"}
+{"level":40,"time":1756552594950,"pid":58499,"msg":"Catch Another errorCannot convert object to primitive value"}
+{"level":30,"time":1756552698477,"pid":58693,"msg":"Authentication successful!"}
+{"level":40,"time":1756552700915,"pid":58693,"msg":"Catch Another errorCannot convert object to primitive value"}
+{"level":30,"time":1756552788591,"pid":58873,"msg":"Authentication successful!"}
+{"level":40,"time":1756552794279,"pid":58873,"msg":"Catch Another errorCannot convert object to primitive value"}
+{"level":30,"time":1756552833166,"pid":58873,"device":{"name":"kal","price":3113,"brandId":5,"typeId":6},"msg":"Create device requested"}
+{"level":40,"time":1756552833166,"pid":58873,"error":"Cannot destructure property 'img' of 'req.files' as it is undefined.","msg":"Catch ApiError"}
+{"level":30,"time":1756552912430,"pid":59664,"msg":"Authentication successful!"}
+{"level":40,"time":1756552930115,"pid":59664,"msg":"Catch Another errorCannot convert object to primitive value"}
+{"level":30,"time":1756552957353,"pid":59997,"msg":"Authentication successful!"}
+{"level":30,"time":1756552959672,"pid":59997,"device":{"name":"kal","price":"313113","brandId":"4","typeId":"4"},"msg":"Create device requested"}
+{"level":40,"time":1756552959689,"pid":59997,"msg":"Error create device"}
+{"level":40,"time":1756552959690,"pid":59997,"error":"повторяющееся значение ключа нарушает ограничение уникальности \"devices_name_key218\"","msg":"Catch ApiError"}
+{"level":30,"time":1756552964044,"pid":59997,"device":{"name":"kaldada","price":"313113","brandId":"4","typeId":"4"},"msg":"Create device requested"}
+{"level":30,"time":1756552964210,"pid":59997,"createdDevice":{"id":29,"name":"kaldada","price":313113,"brandId":4,"typeId":4,"img":"bb871cec-5fdc-4516-9613-cd6708be3d91.jpg","updatedAt":"2025-08-30T11:22:44.044Z","createdAt":"2025-08-30T11:22:44.044Z","rating":null},"msg":"Creating device success"}
+{"level":30,"time":1756553002289,"pid":60108,"msg":"Authentication successful!"}
+{"level":30,"time":1756553078420,"pid":60412,"msg":"Authentication successful!"}
+{"level":30,"time":1756553099174,"pid":60481,"msg":"Authentication successful!"}
+{"level":40,"time":1756553101996,"pid":60481,"msg":"Catch Another errorCannot convert object to primitive value"}
+{"level":30,"time":1756553239743,"pid":61013,"msg":"Authentication successful!"}
+{"level":30,"time":1756553258129,"pid":61113,"msg":"Authentication successful!"}
+{"level":30,"time":1756553271764,"pid":61177,"msg":"Authentication successful!"}
+{"level":30,"time":1756553274774,"pid":61218,"msg":"Authentication successful!"}
+{"level":30,"time":1756553363959,"pid":61328,"msg":"Authentication successful!"}
+{"level":30,"time":1756553366223,"pid":61328,"device":{"name":"kaldada","price":"313113","brandId":"4","typeId":"4"},"msg":"Create device requested"}
+{"level":40,"time":1756553366234,"pid":61328,"msg":"Error create device"}
+{"level":40,"time":1756553366235,"pid":61328,"error":"повторяющееся значение ключа нарушает ограничение уникальности \"devices_name_key218\"","msg":"Catch ApiError"}
+{"level":30,"time":1756553369367,"pid":61328,"device":{"name":"kaldada3131","price":"313113","brandId":"4","typeId":"4"},"msg":"Create device requested"}
+{"level":30,"time":1756553369475,"pid":61328,"createdDevice":{"id":31,"name":"kaldada3131","price":313113,"brandId":4,"typeId":4,"img":"fb706127-fa82-4896-a8cf-9d511a078e59.jpg","updatedAt":"2025-08-30T11:29:29.368Z","createdAt":"2025-08-30T11:29:29.368Z","rating":null},"msg":"Creating device success"}
+{"level":30,"time":1756553435025,"pid":61472,"msg":"Authentication successful!"}
+{"level":30,"time":1756553437771,"pid":61472,"device":{"name":"kaldada313131","price":"313113","brandId":"4","typeId":"4"},"msg":"Create device requested"}
+{"level":30,"time":1756553437883,"pid":61472,"createdDevice":{"id":32,"name":"kaldada313131","price":313113,"brandId":4,"typeId":4,"img":"1fdfc648-ebf9-4493-9856-5fa0eb2de5d2.jpg","updatedAt":"2025-08-30T11:30:37.772Z","createdAt":"2025-08-30T11:30:37.772Z","rating":null},"msg":"Creating device success"}
+{"level":30,"time":1756553447779,"pid":61542,"msg":"Authentication successful!"}
+{"level":30,"time":1756553483469,"pid":61750,"msg":"Authentication successful!"}
+{"level":30,"time":1756553511223,"pid":61750,"msg":"Object doesnt match schema"}
+{"level":40,"time":1756553511223,"pid":61750,"error":"\"price\" must be a number","msg":"Catch ApiError"}
+{"level":30,"time":1756553525596,"pid":61750,"device":{"name":"kaldada313131","price":"231","brandId":"4","typeId":"4","info":"Pizdaaa"},"msg":"Create device requested"}
+{"level":40,"time":1756553525612,"pid":61750,"msg":"Error create device"}
+{"level":40,"time":1756553525612,"pid":61750,"error":"повторяющееся значение ключа нарушает ограничение уникальности \"devices_name_key218\"","msg":"Catch ApiError"}
+{"level":30,"time":1756553528135,"pid":61750,"device":{"name":"kaldada31313131","price":"231","brandId":"4","typeId":"4","info":"Pizdaaa"},"msg":"Create device requested"}
+{"level":30,"time":1756553528240,"pid":61750,"createdDevice":{"id":34,"name":"kaldada31313131","price":231,"brandId":4,"typeId":4,"img":"f95b4b85-531d-4c85-827c-05377d874846.jpg","updatedAt":"2025-08-30T11:32:08.135Z","createdAt":"2025-08-30T11:32:08.135Z","rating":null},"msg":"Creating device success"}
+{"level":30,"time":1756553528240,"pid":61750,"info":"Pizdaaa","msg":"Info is not null"}
+{"level":40,"time":1756553528240,"pid":61750,"msg":"Error create device"}
+{"level":40,"time":1756553528240,"pid":61750,"error":"info.forEach is not a function","msg":"Catch ApiError"}
+{"level":30,"time":1756553658102,"pid":62054,"msg":"Authentication successful!"}
+{"level":30,"time":1756553701052,"pid":62174,"msg":"Authentication successful!"}
+{"level":30,"time":1756554001237,"pid":63796,"msg":"Authentication successful!"}
+{"level":30,"time":1756554162981,"pid":64011,"msg":"Authentication successful!"}
+{"level":30,"time":1756554659815,"pid":65683,"msg":"Authentication successful!"}
+{"level":30,"time":1756554945856,"pid":65683,"msg":"Get all brand requested"}
+{"level":30,"time":1756554945866,"pid":65683,"count":17,"msg":"Successfully get brands"}
+{"level":30,"time":1756554978026,"pid":65683,"msg":"Get all types requested"}
+{"level":30,"time":1756554978036,"pid":65683,"count":6,"msg":"Successfully get types"}
+{"level":30,"time":1756555003915,"pid":66443,"msg":"Authentication successful!"}
+{"level":30,"time":1756555010372,"pid":66443,"msg":"Get all types requested"}
+{"level":30,"time":1756555010381,"pid":66443,"count":6,"msg":"Successfully get types"}
+{"level":30,"time":1756555166169,"pid":66443,"msg":"Get all brand requested"}
+{"level":30,"time":1756555166180,"pid":66443,"count":17,"msg":"Successfully get brands"}
+{"level":30,"time":1756555230635,"pid":66443,"msg":"Get all brand requested"}
+{"level":30,"time":1756555230647,"pid":66443,"count":17,"msg":"Successfully get brands"}
+{"level":30,"time":1756555295073,"pid":66443,"name":"sosala","msg":"Create brand requested"}
+{"level":30,"time":1756555295127,"pid":66443,"brand":{"id":22,"name":"sosala","updatedAt":"2025-08-30T12:01:35.074Z","createdAt":"2025-08-30T12:01:35.074Z"},"msg":"Successfuly create brand"}
+{"level":30,"time":1756555301776,"pid":66443,"name":"sosala","msg":"Create brand requested"}
+{"level":40,"time":1756555301779,"pid":66443,"msg":"Brand creation failed"}
+{"level":40,"time":1756555301779,"pid":66443,"error":"повторяющееся значение ключа нарушает ограничение уникальности \"brands_name_key223\"","msg":"Catch ApiError"}
+{"level":30,"time":1756555311106,"pid":66443,"msg":"Get all brand requested"}
+{"level":30,"time":1756555311108,"pid":66443,"count":18,"msg":"Successfully get brands"}
+{"level":30,"time":1756555501209,"pid":67649,"msg":"Authentication successful!"}
+{"level":30,"time":1756555567785,"pid":67755,"msg":"Authentication successful!"}
+{"level":60,"time":1756558177097,"pid":73972,"msg":"Cannot connect to the server or database"}
+{"level":60,"time":1756558180368,"pid":74012,"msg":"Cannot connect to the server or database"}
+{"level":60,"time":1756558206018,"pid":74075,"msg":"Cannot connect to the server or database"}
+{"level":30,"time":1756558216128,"pid":74128,"msg":"Authentication successful!"}

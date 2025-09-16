@@ -1,0 +1,10 @@
+
+GET http://localhost:3000/api/brand
+
+
+POST  http://localhost:3000/api/brand
+Content-Type: application/json 
+
+{
+    "name": "sosala"
+}
